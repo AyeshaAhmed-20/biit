@@ -1,11 +1,13 @@
+
 {
-  "family": "node-app-tasks",
+  "family": "practical-service-rhdyzr",
   "networkMode": "awsvpc",
-  "executionRoleArn": "arn:aws:iam::550670296225:role/ecsTaskExecutionRole",
+  "executionRoleArn": "arn:aws:iam::906925955723:role/ecsTaskExecutionRole",
+  "taskRoleArn": "arn:aws:iam::906925955723:role/ecsTaskRole",
   "containerDefinitions": [
     {
-      "name": "node-web-app",
-      "image": "550670296225.dkr.ecr.ap-southeast-2.amazonaws.com/pseb-images:latest",
+      "name": "node-container",
+      "image": "906925955723.dkr.ecr.ap-southeast-2.amazonaws.com/repoecr:latest",
       "essential": true,
       "portMappings": [
         {
